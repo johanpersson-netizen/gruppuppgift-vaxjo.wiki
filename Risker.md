@@ -2,5 +2,6 @@ Risker
 
 | Risk | Sannolikhet | Påverkan | Förebyggande åtgärd | Uppföljning |
 | -- | -- | -- | -- | -- |
-| Placeholder| Placeholder | Placeholder | Placeholder | Placeholder | Placeholder | Placeholder | Placeholder | Placeholder | Placeholder |
-Placeholder | Placeholder | Placeholder | Placeholder | Placeholder |
+| Brittmarie ändrar sig hela tiden| Extremt HÖG | Medel | Vi arbetar enligt kanban för att flexibelt ta in nya uppgifter och frakturerar per timme | Kontinuerliga små avstämningar med brittmarieför varje avslutat kort | 
+| Oklar teknisk platform | Medlem | Medel | Vi bygger med HTML,CSS och javascript för att vara nåbar från så många platformar som möjligt. | |
+| Någon i teamet blir sjuk | HöG | Låg | Vi använder oss av mobbprogrammering | |
