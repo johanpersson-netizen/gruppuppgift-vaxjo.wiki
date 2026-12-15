@@ -4,7 +4,7 @@ Reflektion
 
 # Hur metoden påverkade arbetet
 
-# Gunnels behov
+# Berit behov
 
 # AI som bollplank och stöd
 
