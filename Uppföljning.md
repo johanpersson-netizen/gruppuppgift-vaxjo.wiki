@@ -23,8 +23,6 @@ Bra: Vi har gjort många mindre commits ofta.
 Mindre bra: Vissa kort är generella och övergripande.
 Nästagång/Framöver:Korten behöver brytas ner innan de kan flyttas från backlog till redo.
 
-
-
 Protokoll Lean Coffee 2026-12-17:
 
 ## Avstämningen [datum]
