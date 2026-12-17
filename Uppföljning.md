@@ -9,7 +9,7 @@ Vad Teamet ändrade: Vi märkte att vi behövde utöka ett kort till MVP. Välj 
 
 Vissa kort har fått justerat acceptence kriteria och förtydligande.
 
-Metodval: Vi valde kanban för att vi förväntade oss kontinuerliga åsikter och förändringar från Britt-marie under projektet. Den hälper oss med Struktur. 
+Metodval: Vi valde kanban för att vi förväntade oss kontinuerliga åsikter och förändringar från Britt-marie under projektet. Den hälper oss med Struktur. Den kostar en regelbunden kontinuerlig uppföljning av kund men vi anser att flexibiliteten väger tyngre.
 
 Risker:
 
