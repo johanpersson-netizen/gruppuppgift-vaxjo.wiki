@@ -22,7 +22,7 @@ Det visade sig att det var ett fungerande val då det fungerade bra för kunden.
 
 **Någon i teamet blir sjuk**
 För att undvika stop och fördröjningar i produktionen så valde vi att arbeta med mobb-programmering i största möjliga utsträckning.
-Det har visat sig vara ett klokt drag då Albin skadade foten och har behövt medverka via teams.
+Det har visat sig vara ett klokt drag då Albert skadade foten och har behövt medverka via teams.
 
 # Viktiga beslut
 Bytt prioritering av Kort MVP
