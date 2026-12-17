@@ -3,7 +3,7 @@ Uppföljning
 # Avstämning mitt i projektet
 
 Datum: 2026-12-17
-Med Johan,Kevin,Hampus,Ronja och Albert.
+Med Johan, Kevin, Hampus, Ronja och Albert.
 
 Vad Teamet ändrade: Vi märkte att vi behövde utöka ett kort till MVP. Välj behandling med pris och tid har därmed Lagt till MVP. Andra kort kändes beorende av detta.
 
