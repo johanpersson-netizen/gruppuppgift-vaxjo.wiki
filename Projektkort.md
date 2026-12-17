@@ -19,7 +19,7 @@ Kanban. Vi förväntar oss att ändringar och nya behov kommer dyka upp längs p
 Alla skiver kod i mobben 10 minuter var och roterar. Alla fattar konsensusbeslut tilsammans under mobben.
 
 # Definition of Done
-Bygga, Granska, Testa och godkännande av brittmarie.
+Bygga, Granska, Testa.
 
 # Avgränsning
 Under ertapp 1 Kunderna behöver inte ta del utav bokningsystemet. 
