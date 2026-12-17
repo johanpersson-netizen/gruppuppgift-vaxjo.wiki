@@ -25,7 +25,7 @@ Vi antar antar att varje ny bokning är obetald. Betalas på plats via swish ell
 Vi antar grundläggande datorvana och de har tillgång till dator.
 
 # Uppdelning
--
+Under Projektets gång märkte vi att vi behöde dela upp större kort till mindre tasks.
 
 # Prioritering
 Britt maries problem är att excellen itne räcker till och blir snabbt ohållbart när inget system strukturerar upp det. Lätt hänt att post it lappar försvinner och manuella männsikla fel i excellen. Britt marie behöver främst en tydlig översikt.
