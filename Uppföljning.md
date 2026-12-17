@@ -13,6 +13,17 @@ Metodval: Vi valde kanban för att vi förväntade oss kontinuerliga åsikter oc
 
 Risker:
 
+**Brittmarie ändrar sig hela tiden**
+Har inte aktualiserats.
+
+**Oklar teknisk platform**
+Vi valde html/css/javascript för att vi bedömde det som med högst säkerhet var kompatibel med Brittmaries hårdvara.
+Det visade sig att det var ett fungerande val då det fungerade bra för kunden.
+
+**Någon i teamet blir sjuk**
+För att undvika stop och fördröjningar i produktionen så valde vi att arbeta med mobb-programmering i största möjliga utsträckning.
+Det har visat sig vara ett klokt drag då Albin skadade foten och har behövt medverka via teams.
+
 # Viktiga beslut
 Bytt prioritering av Kort MVP
 Stämt av med Brittmarie om Teknikval. HTMl,CSS/Javascript. Allt ok
