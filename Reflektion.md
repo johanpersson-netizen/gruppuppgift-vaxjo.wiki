@@ -14,7 +14,7 @@ Vad det gäller att fokusera på MVP'n till demon gjorde det att vi kunde priori
 
 # BrittMaries behov
 
-Brittmarie är i behov av ett system som hjälper henne strukturera bokningar och betalningar av klipptider.
+Efter demon fick vi bekräftat av Brittmarie av vi täck de viktigaste delarna funktionellt. Dock kom brittmarie med feedback att hon är i behov utav att kunna boka mer steglösa tider. Speicellt för hennes vänninor som ska dricka kaffe i några timmar.
 
 # AI som bollplank och stöd
 Vi använde Ai för att assitera oss med att skriva kod under vissa tillfällen. Ai användes även för att få logiska förklarningar på hur man gå till väga för ett kort med dess acceptance criteria.
