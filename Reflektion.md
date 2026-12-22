@@ -20,3 +20,4 @@ Efter demon fick vi bekräftat av Brittmarie av vi täck de viktigaste delarna f
 Vi använde Ai för att assitera oss med att skriva kod under vissa tillfällen. Ai användes även för att få logiska förklarningar på hur man gå till väga för ett kort med dess acceptance criteria.
 
 # När en annan metod hade passat bättre
+Vi känner att en annan metod som Scrum hade passat oss bättre om vår gruppdynamik hade sett anorlunda ut. Exempelsvis om vi inte varit vädligt mycket för konsensus beslut och kontinuerliga diskussioner om vårt arbete. Då hade Scrum satt tydligare ramar för samtliga i gruppan att arbeta inom som måste följas.
