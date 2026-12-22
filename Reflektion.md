@@ -14,7 +14,7 @@ Vad det gäller att fokusera på MVP'n till demon gjorde det att vi kunde priori
 
 # BrittMaries behov
 
-Efter demon fick vi bekräftat av Brittmarie av vi täck de viktigaste delarna funktionellt. Dock kom brittmarie med feedback att hon är i behov utav att kunna boka mer steglösa tider. Speicellt för hennes vänninor som ska dricka kaffe i några timmar.
+Efter demon fick vi bekräftat av Brittmarie av vi täckt de viktigaste delarna funktionellt. Dock kom Brittmarie med feedback att hon är i behov utav att kunna boka mer steglösa tider. Speciellt för hennes väninnor som ska dricka kaffe i några timmar. Något vi hade förväntat oss men valde att få bekräftat vid Demon.
 
 # AI som bollplank och stöd
 Vi använde Ai för att assitera oss med att skriva kod under vissa tillfällen. Ai användes även för att få logiska förklarningar på hur man går till väga för ett kort med dess acceptance criteria. Fördelen för oss med att använda Ai som stöd i detta projektet möjliggjorde att vi kunde nå MVP och ha fokus på syftet med uppgiften framför att göra kodandet till en flaskhals.
