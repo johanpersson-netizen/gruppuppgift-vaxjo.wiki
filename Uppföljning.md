@@ -27,7 +27,7 @@ Det har visat sig vara ett klokt drag då Albert skadade foten och har behövt m
 # Viktiga beslut
 Bytt prioritering av Kort MVP
 Stämt av med Brittmarie om Teknikval. HTMl,CSS/Javascript. Allt ok
-Efter diskussion med Brittmarie så har vi kommit övernes om tidspannen och pris för varje behandling.
+Efter diskussion med Brittmarie så har vi kommit övernes om pris för varje behandling.
 
 # Avslutande retro
 **Datum:** [2026-12-22]\
