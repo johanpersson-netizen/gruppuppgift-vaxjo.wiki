@@ -17,7 +17,7 @@ Vad det gäller att fokusera på MVP'n till demon gjorde det att vi kunde priori
 Efter demon fick vi bekräftat av Brittmarie av vi täck de viktigaste delarna funktionellt. Dock kom brittmarie med feedback att hon är i behov utav att kunna boka mer steglösa tider. Speicellt för hennes vänninor som ska dricka kaffe i några timmar.
 
 # AI som bollplank och stöd
-Vi använde Ai för att assitera oss med att skriva kod under vissa tillfällen. Ai användes även för att få logiska förklarningar på hur man gå till väga för ett kort med dess acceptance criteria.
+Vi använde Ai för att assitera oss med att skriva kod under vissa tillfällen. Ai användes även för att få logiska förklarningar på hur man går till väga för ett kort med dess acceptance criteria. Fördelen för oss med att använda Ai som stöd i detta projektet möjliggjorde att vi kunde nå MVP och ha fokus på syftet med uppgiften framför att göra kodandet till en flaskhals.
 
 # När en annan metod hade passat bättre
 Vi känner att en annan metod som Scrum hade passat oss bättre om vår gruppdynamik hade sett anorlunda ut. Exempelsvis om vi inte varit vädligt mycket för konsensus beslut, samma ambitionsnivå och kontinuerliga diskussioner om vårt arbete. Då hade Scrum satt tydligare ramar för samtliga i gruppan att arbeta inom som måste följas.
