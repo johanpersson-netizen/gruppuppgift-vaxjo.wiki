@@ -33,4 +33,5 @@ Efter diskussion med Brittmarie så har vi kommit övernes om tidspannen och pri
 
 Bra: Vi har gjort många mindre commits ofta.
 Mindre bra: Vissa kort är generella och övergripande.
+
 Nästagång/Framöver:Korten behöver brytas ner innan de kan flyttas från backlog till redo.
