@@ -7,6 +7,11 @@ Först började vi med att bena ner alla behoven. Skapade våra projektkort och 
 
 # Hur metoden påverkade arbetet
 
+Valet av kanban ledde till att vi snabbt kunde komma igång och inte behövde spendera tid på rollfördelningen. Något vi kände var överflödigt då vi alla ständigt strävar efter konsensusbeslut och vi vid det här laget är tämligen synkroniserade.
+Mobbprogrammeringen ledde till att arbetsflödet aldrig skapade några flaskhalsar då vi nästan alltid bara körde ett kort i taget från Ready till Done. Endast vid ett tillfälle blev det två då vi insåg att den tekniska lösningen på ett kort krävde att ett annat slutfördes före.
+
+Vad det gäller att fokusera på MVP'n till demon gjorde det att vi kunde prioritera rätt saker och leverera en demo som inte var överarbetad och undermedvetet låste Brittmarie vid några större designval.
+
 # BrittMaries behov
 
 Brittmarie är i behov av ett system som hjälper henne strukturera bokningar och betalningar av klipptider.
