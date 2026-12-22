@@ -21,3 +21,4 @@ Vi använde Ai för att assitera oss med att skriva kod under vissa tillfällen.
 
 # När en annan metod hade passat bättre
 Vi känner att en annan metod som Scrum hade passat oss bättre om vår gruppdynamik hade sett anorlunda ut. Exempelsvis om vi inte varit vädligt mycket för konsensus beslut, samma ambitionsnivå och kontinuerliga diskussioner om vårt arbete. Då hade Scrum satt tydligare ramar för samtliga i gruppan att arbeta inom som måste följas.
+Vi kände också att om tidspressen varit högre och vi haft mindre tid för att fokusera på lärande och behövt prioritera att produktionsmål så hade vi antagligen behövt jobba mindre med mobbprogrammering och mer med uppdelade produktionsmål.
