@@ -33,19 +33,14 @@ Efter diskussion med Brittmarie så har vi kommit övernes om tidspannen och pri
 **Datum:** [20261222]\
 **Med:** [Hampus, Johan, Kevin, Ronja och Albert]
 ### Åtgärderna från halvtidsretron
-- [Åtgärd]: blev den av, och hjälpte den?
+- Vi förtydligade korten och bröt ner dom i mindre delar.
 ### Plus: vad fungerade bra?
--
+-Vi fortsatte göra täta commits och tack vare mobb-programmering kunde vi godkänna PR:s frekvent.
 ### Minus: vad kan bli bättre?
--
+-Vi hade initialt kunnat spendera mer tid på att förtydliga uppgiften bättre.
 ### Varför blev det så?
--
+-Vi borde konkretiserat Britt-Maries problemformulering bättre. För att göra så få antaganden som möjligt.
 ### Hade en annan metod passat bättre?
--
+-Nej, det tycker inte vi som grupp. 
 ### Till nästa projekt
--
-
-Bra: Vi har gjort många mindre commits ofta.
-Mindre bra: Vissa kort är generella och övergripande.
-
-Nästagång/Framöver:Korten behöver brytas ner innan de kan flyttas från backlog till redo.
+-Mer tid på kommunikationen med Britt-Marie innan vi påbörjade att skapa Kanban kort.
