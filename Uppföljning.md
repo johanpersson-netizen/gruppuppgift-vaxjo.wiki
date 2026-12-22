@@ -30,7 +30,7 @@ Stämt av med Brittmarie om Teknikval. HTMl,CSS/Javascript. Allt ok
 Efter diskussion med Brittmarie så har vi kommit övernes om tidspannen och pris för varje behandling.
 
 # Avslutande retro
-**Datum:** [20261222]\
+**Datum:** [2026-12-22]\
 **Med:** [Hampus, Johan, Kevin, Ronja och Albert]
 ### Åtgärderna från halvtidsretron
 - Vi förtydligade korten och bröt ner dom i mindre delar.
